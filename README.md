@@ -1,5 +1,8 @@
 # agent-harness
 
+## SKILLS.sh
+*-[skills.sh](https://skills.sh/)*
+
 ## Vercel
 
 - [agent skills](https://github.com/vercel-labs/agent-skills)
